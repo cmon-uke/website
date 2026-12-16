@@ -14,8 +14,6 @@ Insurance documents are often complex and hard to understand. [DIALOGIC](https:/
 
 DIALOGIC builds on the EIC Pathfinder project [ASTOUND](../astound/), whose platform for analysing complex documents included a linguistic-pragmatic analysis engine and a theory-of-mind module, and on our study of theory of mind in large language models and humans ([Strachan et al., *Nature Human Behaviour*, 2024](https://doi.org/10.1038/s41562-024-01882-z)).
 
-The project runs from April 2026 to March 2028. It is carried out by [Indeep AI](https://indeep-ai.com/) as sole beneficiary; Cristina Becchio is Indeep AI's Chief Scientific Advisor.
-
-DIALOGIC is funded by the European Union through the European Innovation Council (EIC Transition), grant agreement No. 101292160.
+The project runs from April 2026 to March 2028.
 
 [Project website](https://dialogic-ai.eu/) · [Project page on CORDIS](https://cordis.europa.eu/project/id/101292160)
