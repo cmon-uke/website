@@ -42,6 +42,12 @@ social:
 - icon: envelope
   icon_pack: fas
   link: 'mailto:v.peviani@uke.de'
+- icon: graduation-cap
+  icon_pack: fas
+  link: https://scholar.google.com/citations?user=hH5hOX0AAAAJ
+- icon: orcid
+  icon_pack: fab
+  link: https://orcid.org/0000-0002-9147-7845
 
 # Link to a PDF of your resume/CV.
 # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.toml`, 
