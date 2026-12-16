@@ -169,3 +169,7 @@ content:
     label: Team page layout
     type: file
     path: content/people/index.md
+  - name: publications
+    label: Publications (BibTeX)
+    type: file
+    path: content/publications/bibliography.bib

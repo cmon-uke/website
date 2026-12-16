@@ -16,7 +16,7 @@ The site is built with [Hugo](https://gohugo.io) and the [Hugo Blox research gro
 |---|---|---|
 | Team profile | `content/authors/<folder>/_index.md` and `avatar.jpg` | One folder per person (e.g. `VPeviani`). The `authors:` field must equal the folder name. |
 | Team page groups | `user_groups:` in each profile | The team page shows these groups: `Principal Investigator`, `Lab members`, `Affiliated`, `Alumni`. Spelling and capitals must match exactly. To move someone to alumni, change their group to `Alumni` and their role to e.g. `Former Postdoc`. |
-| Publications | Google Doc "Lab Publication List" in the lab Google Drive (Website folder) | Not in this repository. See below. |
+| Publications | [content/publications/bibliography.bib](content/publications/bibliography.bib) | BibTeX; see below. |
 | Current experiments | `content/current.md` | Instructions are inside the file. |
 | Events (lab meetings) | Google Sheet "Lab Meeting Schedule", tab `Public` | Not in this repository. Rows in the `Public` tab appear on the Events page; the Description column shows when an event is clicked. The code is in `content/event/_index.md`; leave it alone unless you know JavaScript. |
 | Projects | `content/project/<name>/index.md` and `featured.jpg` | |
@@ -34,7 +34,9 @@ For a **new profile** in the website editor, the folder is named after the displ
 
 ### Publications
 
-The publications page ([content/publications/_index.md](content/publications/_index.md)) loads its BibTeX from the Google Doc "Lab Publication List" (published to the web). To add a paper, add its BibTeX entry at the top of that Doc. The website doesn't need to change. Google Scholar entries often contain curly brackets inside titles or author lists, which break the list; replace them with quotation marks.
+The publications page ([content/publications/_index.md](content/publications/_index.md)) reads [content/publications/bibliography.bib](content/publications/bibliography.bib). To add a paper, add its BibTeX entry at the top of that file (in Pages CMS under "Publications (BibTeX)", or on GitHub with the pencil icon). Use quotation marks around values: curly brackets inside titles or author lists, common in Google Scholar exports, break the list. Until December 2026 the list lived in the Google Doc "Lab Publication List" in the lab Drive; that Doc is no longer read by the site.
+
+The "Selected publications" at the top of the page are chosen by BibTeX key in the `bibtexkey` attribute in `_index.md`.
 
 ### New lab members and the publication filter
 

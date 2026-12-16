@@ -22,11 +22,11 @@ banner:
 
 </script>
 <script type="text/javascript" src="bibtex_js.js"></script>
-<bibtex src="https://docs.google.com/document/d/e/2PACX-1vQz4mr-6eseEY8CxNC8xQwIe3oHS5HkcOF-f7n2GSKec7g4ItedH07D-ilu2hoZA7uNCVUrOzNpX77L/pub?output=txt"></bibtex>
+<bibtex src="bibliography.bib"></bibtex>
 
 <!-- SELECTED PUBLICATIONS
   To change the selection, edit the list of BibTeX keys in bibtexkey below
-  (the name after @article{ in the Google Doc), separated by |.
+  (the name after @article{ in bibliography.bib), separated by |.
   The callback stops the search bar from filtering this list. -->
 <p><a href="#all_publications">Jump to all publications ↓</a></p>
 <h3>Selected publications</h3>
@@ -35,6 +35,7 @@ banner:
 </div>
 
 <h3 id="all_publications">All publications</h3>
+<p>Cristina Becchio's publications are also listed on <a href="https://orcid.org/0000-0002-6845-0521" target="_blank">ORCID</a>.</p>
 <div id="all_publications_list">
 <div id="bibfilters" class="search_bar">
   <select class="bibtex_search bibtex_generate_author" search="author">
