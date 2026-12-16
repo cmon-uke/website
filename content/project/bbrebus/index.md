@@ -1,6 +1,7 @@
 ---
 title: BB-REBUS
 date: 2025-01-01
+featured: true
 image:
   focal_point: 'top'
 

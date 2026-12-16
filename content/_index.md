@@ -48,14 +48,33 @@ sections:
 
   - block: collection
     content:
-      title: Projects
-      subtitle: A list of our current grants 
+      title: Current projects
+      subtitle: Our current grants
       text:
       count: 5
       filters:
         author: ''
         category: ''
-        exclude_featured: false
+        featured_only: true
+        publication_type: ''
+        tag: ''
+      offset: 0
+      order: desc
+      page_type: project
+    design:
+      view: compact
+      columns: '2'
+  
+  - block: collection
+    content:
+      title: Past projects
+      subtitle: Completed grants
+      text:
+      count: 5
+      filters:
+        author: ''
+        category: ''
+        exclude_featured: true
         publication_type: ''
         tag: ''
       offset: 0
