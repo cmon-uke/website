@@ -18,6 +18,7 @@ The site is built with [Hugo](https://gohugo.io) and the [Hugo Blox research gro
 | Team page groups | `user_groups:` in each profile | The team page shows these groups: `Principal Investigator`, `Lab members`, `Affiliated`, `Alumni`. Spelling and capitals must match exactly. To move someone to alumni, change their group to `Alumni` and their role to e.g. `Former Postdoc`. |
 | Publications | Google Doc "Lab Publication List" in the lab Google Drive (Website folder) | Not in this repository. See below. |
 | Current experiments | `content/current.md` | Instructions are inside the file. |
+| Events (lab meetings) | Google Sheet "Lab Meeting Schedule", tab `Public` | Not in this repository. Rows in the `Public` tab appear on the Events page; the Description column shows when an event is clicked. The code is in `content/event/_index.md`; leave it alone unless you know JavaScript. |
 | Projects | `content/project/<name>/index.md` and `featured.jpg` | |
 | Home, research, contact | `content/_index.md`, `content/research.md`, `content/contact/index.md` | Built from blocks. Keep the indentation. |
 | Menu, site settings | `config/_default/menus.yaml`, `config/_default/params.yaml` | Change rarely. |
@@ -34,6 +35,10 @@ For a **new profile** in the website editor, the folder is named after the displ
 ### Publications
 
 The publications page ([content/publications/_index.md](content/publications/_index.md)) loads its BibTeX from the Google Doc "Lab Publication List" (published to the web). To add a paper, add its BibTeX entry at the top of that Doc. The website doesn't need to change. Google Scholar entries often contain curly brackets inside titles or author lists, which break the list; replace them with quotation marks.
+
+### New lab members and the publication filter
+
+The "Filter by Author" menu on the publications page only lists names in `authorsList` at the top of `content/publications/_index.md`. When someone joins, add their name there exactly as it appears in the BibTeX author field (e.g. `"P. Bouss"`); a name only shows up once they have a publication in the list.
 
 ### Current experiments
 
