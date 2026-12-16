@@ -183,3 +183,11 @@
   width: 4.5rem;
   flex-shrink: 0;
 }
+
+/* Selected publications: show the year after the title */
+#selected_publications .year {
+  display: inline !important;
+  font-weight: normal;
+}
+#selected_publications .year::before { content: " ("; }
+#selected_publications .year::after { content: ")"; }
