@@ -31,7 +31,7 @@ banner:
 <p><a href="#all_publications">Jump to all publications ↓</a></p>
 <h3>Selected publications</h3>
 <div id="selected_publications">
-<div class="bibtex_display" bibtexkey="^(pmid38769463|pansardi2026altruistic|becchio2024kinematic|pmid22557961|pmid29232684)$" callback="bibtex_display.classList.replace('bibtex_display', 'bibtex_selected')"></div>
+<div class="bibtex_display" bibtexkey="^(pmid38769463|pansardi2026altruistic|becchio2024kinematic|pmid22557961|pmid35101921)$" callback="bibtex_display.classList.replace('bibtex_display', 'bibtex_selected')"></div>
 </div>
 
 <h3 id="all_publications">All publications</h3>
