@@ -173,3 +173,13 @@
   margin-top: 0.5em;
   margin-bottom: 0.5em;
 }
+
+// the full list sits inside the article column (which clips overflow):
+// keep the year labels inside the column instead of in the left margin
+#all_publications_list .year_container {
+  margin-left: 0;
+}
+#all_publications_list .year_container h4 {
+  width: 4.5rem;
+  flex-shrink: 0;
+}
