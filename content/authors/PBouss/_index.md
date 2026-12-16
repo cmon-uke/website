@@ -29,7 +29,16 @@ interests:
 
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/getting-started/page-builder/#icons
-social: []
+social:
+- icon: envelope
+  icon_pack: fas
+  link: 'mailto:p.bouss@uke.de'
+- icon: graduation-cap
+  icon_pack: fas
+  link: https://scholar.google.com/citations?user=cKJNP4EAAAAJ
+- icon: orcid
+  icon_pack: fab
+  link: https://orcid.org/0000-0003-2498-0536
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ""
