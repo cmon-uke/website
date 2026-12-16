@@ -36,7 +36,7 @@ For a **new profile** in the website editor, the folder is named after the displ
 
 The publications page ([content/publications/_index.md](content/publications/_index.md)) reads [content/publications/bibliography.bib](content/publications/bibliography.bib). To add a paper, add its BibTeX entry at the top of that file (in Pages CMS under "Publications (BibTeX)", or on GitHub with the pencil icon). Use quotation marks around values: curly brackets inside titles or author lists, common in Google Scholar exports, break the list. Until December 2026 the list lived in the Google Doc "Lab Publication List" in the lab Drive; that Doc is no longer read by the site.
 
-The "Selected publications" at the top of the page are chosen by BibTeX key in the `bibtexkey` attribute in `_index.md`.
+The "Selected publications" at the top of the page are chosen by BibTeX key in the `bibtexkey` attribute in `_index.md`. The full list only shows years from `generateBibliographyHTML(2002, …)` onward (bottom of `_index.md`); lower that number if an older paper is added.
 
 ### New lab members and the publication filter
 
