@@ -60,6 +60,10 @@ banner:
         }
         row_details.append(event_time)
         var presenter = rowData.Who;
+        // private or internal meetings: show no name
+        if (/private|internal/i.test((rowData.Location || '') + ' ' + (rowData.Description || ''))) {
+          presenter = 'Internal lab meeting';
+        }
         var event_title = $('<div class="event-row-title">'+presenter+'</div>')
         row_details.append(event_title)
         if (rowData.Location !== '') {
