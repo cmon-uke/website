@@ -1,6 +1,7 @@
 ---
 title: DIALOGIC
 date: 2026-04-01
+featured: true
 image:
   focal_point: 'top'
 ---
