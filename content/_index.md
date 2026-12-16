@@ -32,7 +32,7 @@ sections:
       title: Our research
       subtitle: 
       text: 
-        The Cognition, Motion and Neuroscience Laboratory at [University Medical Center Hamburg-Eppendorf](https://uke.de), investigates how movement encodes and transmits information about cognitive states, bridging the gap between behaviour, cognition, and neural activity. 
+        The Cognition, Motion and Neuroscience Laboratory at [University Medical Center Hamburg-Eppendorf](https://uke.de) investigates how movement encodes and transmits information about cognitive states, bridging the gap between behaviour, cognition, and neural activity. 
 
 
 

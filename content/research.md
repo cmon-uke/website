@@ -80,7 +80,7 @@ sections:
     content:
       title: Our Research
       text: |-
-        Our research combines advanced kinematic, psychophysic, and neuroscience methods, including fMRI, TMS, and high density electromyography (hdEMG), with computational approaches to investigate how information encoded in complex movement patterns is transmitted and communicated. 
+        Our research combines advanced kinematic, psychophysical, and neuroscience methods, including fMRI, TMS, and high density electromyography (hdEMG), with computational approaches to investigate how information encoded in complex movement patterns is transmitted and communicated. 
         
 
         On this page we give a brief overview of our main research themes
@@ -100,7 +100,7 @@ sections:
       title: Neurodevelopment of kinematic coding
       subtitle:  
       text: |-
-        The ability to extract and transmit information through movement is shaped by development and can be disrupted in neurological and psychiatric conditions. We investigate how kinematic coding mechanisms emerge over the lifespan and how they are altered in disorders such as autism and schizophrenia. By combining kinematic methods with computational modelling, we aim to dissect the computations underlying encoding and readout alternatives, and to develop predictive models of impaired action planning and prediction.
+        The ability to extract and transmit information through movement is shaped by development and can be disrupted in neurological and psychiatric conditions. We investigate how kinematic coding mechanisms emerge over the lifespan and how they are altered in disorders such as autism and schizophrenia. By combining kinematic methods with computational modelling, we aim to dissect the computations underlying encoding and readout alterations, and to develop predictive models of impaired action planning and prediction.
     design:
       columns: '2'
   - block: markdown
