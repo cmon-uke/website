@@ -23,6 +23,18 @@ banner:
 <script type="text/javascript" src="bibtex_js.js"></script>
 <bibtex src="https://docs.google.com/document/d/e/2PACX-1vQz4mr-6eseEY8CxNC8xQwIe3oHS5HkcOF-f7n2GSKec7g4ItedH07D-ilu2hoZA7uNCVUrOzNpX77L/pub?output=txt"></bibtex>
 
+<!-- SELECTED PUBLICATIONS
+  To change the selection, edit the list of BibTeX keys in bibtexkey below
+  (the name after @article{ in the Google Doc), separated by |.
+  The callback stops the search bar from filtering this list. -->
+<p><a href="#all_publications">Jump to all publications ↓</a></p>
+<h3>Selected publications</h3>
+<div id="selected_publications">
+<div class="bibtex_display" bibtexkey="^(becchio2024kinematic|pmid38769463|pmid35101921|pmid37339628|pmid32976808|pmid30242132|pmid29066076|pmid29722797)$" callback="bibtex_display.classList.replace('bibtex_display', 'bibtex_selected')"></div>
+</div>
+
+<h3 id="all_publications">All publications</h3>
+<div id="all_publications_list">
 <div id="bibfilters" class="search_bar">
   <select class="bibtex_search bibtex_generate_author" search="author">
     <option value="">Filter by Author</option>
@@ -55,6 +67,8 @@ banner:
   </span></span> 
 </div>
 
+</div>
+
 <script>
 function generateBibliographyHTML(startYear, endYear) {
     for (let year = endYear; year >= startYear; year--) {
@@ -73,12 +87,12 @@ function generateBibliographyHTML(startYear, endYear) {
         container.appendChild(head)
         container.appendChild(pubs)
 
-        wrapper = document.getElementsByClassName('universal-wrapper')[1]
+        wrapper = document.getElementById('all_publications_list')
         wrapper.appendChild(container)
     }
 }
 
 // generate the bibliographies, starting from whichever year you want
-generateBibliographyHTML(2003, 2025);
+generateBibliographyHTML(2003, new Date().getFullYear());
 
 </script>

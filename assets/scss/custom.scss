@@ -168,3 +168,8 @@
   color: grey;
   font-weight: lighter;
 }
+// selected publications at the top of the publications page
+#selected_publications .bibtexentry {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
