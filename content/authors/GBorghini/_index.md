@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position/tagline
-role: Postdoc
+role: Former Postdoc
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -57,7 +57,7 @@ social:
 email: ""
 
 user_groups:
-  - Lab members
+  - Alumni
 ---
 Giulia Borghini is a cognitive neuroscientist specialising in speech perception, listening effort, and intention understanding. She earned her Ph.D. in Speech Neuroscience from University College London (UCL), where she investigated the cognitive and auditory factors influencing speech comprehension. She then pursued postdoctoral research at the Italian Institute of Technology (IIT - Centre for Human Technology, Genoa), focusing on intention reading, predictive gaze behaviour and artificial intelligence applications in Theory of Mind. Her research at IIT focused on understanding how humans anticipate others’ intentions and actions using eye-tracking and computational modeling, in healthy and clinical populations. 
 

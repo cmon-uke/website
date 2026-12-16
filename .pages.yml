@@ -1,0 +1,171 @@
+# Pages CMS configuration (https://pagescms.org/docs/configuration/)
+# Gives lab members a form-based editor for the website at https://app.pagescms.org
+# Editors are invited by e-mail and do not need a GitHub account.
+
+media:
+  - name: images
+    label: Images
+    input: assets/media
+    output: media
+    categories: [image]
+    rename: safe
+  - name: team-photos
+    label: Team photos
+    # Profile photos live in each person's folder as avatar.jpg.
+    # Upload here, into your own folder, and name the file avatar.jpg.
+    input: content/authors
+    output: /author
+    categories: [image]
+
+content:
+  # ---------------------------------------------------------------- Team
+  - name: team
+    label: Team profiles
+    type: collection
+    path: content/authors
+    # New profiles get a folder named after the display name, slugified
+    # ("Valeria Peviani" -> valeria-peviani/). Username must equal that.
+    filename: '/{primary}/_index.md'
+    view:
+      layout: tree
+      node: _index.md
+      primary: title
+      fields: [title, role]
+    exclude: [avatar.jpg]
+    fields:
+      - name: title
+        label: Display name
+        type: string
+        required: true
+      - name: first_name
+        label: First name
+        type: string
+      - name: last_name
+        label: Last name
+        description: Used to sort the team page.
+        type: string
+      - name: authors
+        label: Username
+        description: 'Must be exactly the folder name. Existing profiles: keep it (e.g. VPeviani). New profiles: display name in lowercase with hyphens (Valeria Peviani -> valeria-peviani).'
+        type: string
+        list: { min: 1, max: 1 }
+        required: true
+      - name: superuser
+        label: Primary user of the site (PI only)
+        type: boolean
+        default: false
+      - name: highlight_name
+        label: Highlight name
+        type: boolean
+        default: false
+      - name: role
+        label: Role shown under the name
+        description: e.g. Postdoc, PhD Student, Former Postdoc
+        type: string
+      - name: user_groups
+        label: Groups on the team page
+        description: 'Shown on the team page: Principal Investigator, Lab members, Affiliated, Alumni (spelling and capitals must match exactly).'
+        type: string
+        list: true
+      - name: organizations
+        label: Affiliations
+        type: object
+        list: true
+        fields:
+          - name: name
+            type: string
+          - name: url
+            type: string
+      - name: bio
+        label: Short bio (one line)
+        type: string
+      - name: interests
+        label: Interests
+        type: string
+        list: true
+      - name: education
+        label: Education
+        type: object
+        fields:
+          - name: courses
+            type: object
+            list: true
+            fields:
+              - name: course
+                type: string
+              - name: institution
+                type: string
+              - name: year
+                type: string
+      - name: social
+        label: Links (e-mail, ORCID, Google Scholar, ...)
+        description: 'Common icons: envelope (pack fas), graduation-cap (fas, Google Scholar), globe (fas, website), orcid (fab), researchgate (fab). E-mail links start with mailto:'
+        type: object
+        list: true
+        fields:
+          - name: icon
+            type: string
+          - name: icon_pack
+            type: select
+            options:
+              values: [fas, fab, ai]
+          - name: link
+            type: string
+      - name: email
+        label: Gravatar e-mail (leave empty)
+        type: string
+      - name: body
+        label: Biography
+        type: rich-text
+
+  # ---------------------------------------------------------------- Projects
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/project
+    filename: '/{primary}/index.md'
+    view:
+      layout: tree
+      node: index.md
+      primary: title
+    exclude: [_index.md, featured.jpg]
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+      - name: image
+        type: object
+        fields:
+          - name: focal_point
+            label: Image focal point
+            type: select
+            options:
+              values: [top, center, bottom, smart]
+      - name: body
+        label: Text (the part before <!--more--> is the summary)
+        type: rich-text
+
+  # ---------------------------------------------------------------- Single pages
+  # These pages are built from blocks; they open in a text editor.
+  - name: current
+    label: Current experiments
+    type: file
+    path: content/current.md
+  - name: home
+    label: Home page
+    type: file
+    path: content/_index.md
+  - name: research
+    label: Research page
+    type: file
+    path: content/research.md
+  - name: contact
+    label: Contact page
+    type: file
+    path: content/contact/index.md
+  - name: people
+    label: Team page layout
+    type: file
+    path: content/people/index.md
