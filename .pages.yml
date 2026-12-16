@@ -135,6 +135,9 @@ content:
         required: true
       - name: date
         type: date
+      - name: featured
+        label: Current project (switch off to move it to past projects)
+        type: boolean
       - name: image
         type: object
         fields:
@@ -173,3 +176,7 @@ content:
     label: Publications (BibTeX)
     type: file
     path: content/publications/bibliography.bib
+  - name: publications-page
+    label: Publications page (selected publications, author filter)
+    type: file
+    path: content/publications/_index.md
