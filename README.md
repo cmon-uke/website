@@ -18,7 +18,7 @@ The site is built with [Hugo](https://gohugo.io) and the [Hugo Blox research gro
 | Team page groups | `user_groups:` in each profile | The team page shows these groups: `Principal Investigator`, `Lab members`, `Affiliated`, `Alumni`. Spelling and capitals must match exactly. To move someone to alumni, change their group to `Alumni` and their role to e.g. `Former Postdoc`. |
 | Publications | [content/publications/bibliography.bib](content/publications/bibliography.bib) | BibTeX; see below. |
 | Current experiments | `content/current.md` | Instructions are inside the file. |
-| Events (lab meetings) | Google Sheet "Lab Meeting Schedule", tab `Public` | Not in this repository. Rows in the `Public` tab appear on the Events page; the Description column shows when an event is clicked. The code is in `content/event/_index.md`; leave it alone unless you know JavaScript. |
+| Events (lab meetings) | Google Sheet "Lab Meeting Schedule", tab `Public` | Not in this repository. Rows in the `Public` tab appear on the Events page; the Description column shows when an event is clicked. Rows dated before today are hidden automatically (dates as DD.MM.YYYY); moving them to the `History` tab is optional tidying. The code is in `content/event/_index.md`; leave it alone unless you know JavaScript. |
 | Projects | `content/project/<name>/index.md` and `featured.jpg` | |
 | Home, research, contact | `content/_index.md`, `content/research.md`, `content/contact/index.md` | Built from blocks. Keep the indentation. |
 | Menu, site settings | `config/_default/menus.yaml`, `config/_default/params.yaml` | Change rarely. |

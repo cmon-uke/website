@@ -22,6 +22,14 @@ banner:
       console.log(table)
       for (const i in tableData) {
         var rowData = tableData[i]
+        // skip events whose date (DD.MM.YYYY) is before today; rows without a date are kept
+        const skipParts = (rowData.Date || '').trim().split(".");
+        if (skipParts.length === 3) {
+          const eventDay = new Date(skipParts[2], skipParts[1] - 1, skipParts[0]);
+          const today = new Date();
+          today.setHours(0, 0, 0, 0);
+          if (!isNaN(eventDay) && eventDay < today) continue;
+        }
         var row = $('<div class="event-row"></div>')
         // extract the dates 
         var dateStr = rowData.Date;
