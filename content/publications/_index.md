@@ -35,7 +35,7 @@ banner:
 </div>
 
 <h3 id="all_publications">All publications</h3>
-<p>Cristina Becchio's publications are also listed on <a href="https://orcid.org/0000-0002-6845-0521" target="_blank">ORCID</a>.</p>
+<p>Cristina Becchio's publications are also listed on <a href="https://orcid.org/0000-0002-6845-0521" target="_blank">ORCID</a> and <a href="https://scholar.google.com/citations?user=fcTL2mgAAAAJ&amp;view_op=list_works" target="_blank">Google Scholar</a>.</p>
 <div id="all_publications_list">
 <div id="bibfilters" class="search_bar">
   <select class="bibtex_search bibtex_generate_author" search="author">
