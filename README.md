@@ -13,7 +13,7 @@ Most changes are made in the **website editor** at <https://app.pagescms.org>. Y
 1. Open **Team profiles** and click your name.
 2. Change the fields you want: role, short bio, interests, education, biography.
 3. **Links:** add one line per link. Copy the icon names from an existing profile: `envelope` (e-mail), `graduation-cap` (Google Scholar), and `globe` (website) use icon pack `fas`; `orcid` uses `fab`.
-4. **Photo:** open **Media → Team photos**, go into your folder, and upload a square photo named `avatar.jpg`. It replaces the old one.
+4. **Photo:** open **Media → Team photos**, go into your folder, and upload a square photo named `avatar.jpg`, at least 600 × 600 px with your face in the center. It replaces the old one.
 
 ### Add a publication
 
