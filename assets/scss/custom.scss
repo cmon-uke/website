@@ -193,10 +193,9 @@
 #selected_publications .year::after { content: ")"; }
 
 /* People page. Cards: up to 7 per row on desktop, 2 side by side on phones.
-   Three tiers, with text scaled to the photo (name ≈ 0.13 × photo width,
+   Two tiers, with text scaled to the photo (name ≈ 0.13 × photo width,
    never below 13 px; fixed px, since the theme shrinks rem on phones):
-     PI                      photo 160, name 20, role 15
-     Lab members             photo 130, name 18, role 14
+     PI and lab members      photo 130, name 18, role 14
      Affiliated and Alumni   photo  95, name 16, role 13
    The group classes come from layouts/partials/blocks/people.html. */
 .people-widget .people-person {
@@ -215,7 +214,12 @@
 }
 .people-widget .people-group-principal-investigator {
   width: auto;
-  min-width: 220px; /* room for the photo and the role on one line */
+  min-width: 220px; /* room for the role on one line */
+}
+
+/* Less white space between the last row and the footer (theme: 110 px). */
+#section-people {
+  padding-bottom: 30px;
 }
 
 .people-widget .avatar {
@@ -232,10 +236,6 @@
   color: rgba(255, 255, 255, 0.75);
 }
 .people-widget .network-icon { font-size: 14px; }
-
-.people-widget .people-group-principal-investigator .avatar { max-width: 160px; }
-.people-widget .people-group-principal-investigator .portrait-title h2 { font-size: 20px; }
-.people-widget .people-group-principal-investigator .portrait-title h3 { font-size: 15px; }
 
 .people-widget .people-group-affiliated .avatar,
 .people-widget .people-group-alumni .avatar { max-width: 95px; }
