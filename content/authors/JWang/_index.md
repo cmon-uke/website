@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position/tagline
-role: PhD Student
+role: Visiting PhD Student
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -37,4 +37,4 @@ email: ""
 user_groups:
   - Lab members
 ---
-
+Jian Wang is a visiting PhD student at the University Medical Center Hamburg-Eppendorf (UKE) and a PhD candidate in Psychology at Shanghai University of Sport, China. His research interests lie at the intersection of cognitive and computational neuroscience, with a particular focus on predictive processing, action perception, and sensorimotor integration. He investigates how the brain generates and integrates expectations to support perceptual inference and adaptive action, as well as how information conveyed through movement kinematics shapes perceptual decisions. His research combines behavioural, neuroimaging, and computational approaches to understanding the mechanisms underlying perception and action.
