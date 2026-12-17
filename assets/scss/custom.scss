@@ -191,3 +191,55 @@
 }
 #selected_publications .year::before { content: " ("; }
 #selected_publications .year::after { content: ")"; }
+
+/* People page. Cards: up to 7 per row on desktop, 2 side by side on phones.
+   Three tiers, with text scaled to the photo (name ≈ 0.13 × photo width,
+   never below 13 px; fixed px, since the theme shrinks rem on phones):
+     PI                      photo 160, name 20, role 15
+     Lab members             photo 130, name 18, role 14
+     Affiliated and Alumni   photo  95, name 16, role 13
+   The group classes come from layouts/partials/blocks/people.html. */
+.people-widget .people-person {
+  flex: 0 0 auto;   /* override Bootstrap's col-12 (full width on phones) */
+  max-width: none;
+  width: 50%;
+}
+@media (min-width: 576px) {
+  .people-widget .people-person { width: 33.33%; }
+}
+@media (min-width: 768px) {
+  .people-widget .people-person { width: 25%; }
+}
+@media (min-width: 992px) {
+  .people-widget .people-person { width: 14.28%; }
+}
+.people-widget .people-group-principal-investigator {
+  width: auto;
+  min-width: 220px; /* room for the photo and the role on one line */
+}
+
+.people-widget .avatar {
+  max-width: 130px;
+  border: 1px solid rgba(0, 0, 0, 0.12); /* ring for photos with a white background */
+}
+.people-widget .portrait-title h2 { font-size: 18px; }
+.people-widget .portrait-title h3 {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.7); /* theme default 0.54 is too faint */
+}
+.dark .people-widget .portrait-title h3 {
+  color: rgba(255, 255, 255, 0.75);
+}
+.people-widget .network-icon { font-size: 14px; }
+
+.people-widget .people-group-principal-investigator .avatar { max-width: 160px; }
+.people-widget .people-group-principal-investigator .portrait-title h2 { font-size: 20px; }
+.people-widget .people-group-principal-investigator .portrait-title h3 { font-size: 15px; }
+
+.people-widget .people-group-affiliated .avatar,
+.people-widget .people-group-alumni .avatar { max-width: 95px; }
+.people-widget .people-group-affiliated .portrait-title h2,
+.people-widget .people-group-alumni .portrait-title h2 { font-size: 16px; }
+.people-widget .people-group-affiliated .portrait-title h3,
+.people-widget .people-group-alumni .portrait-title h3 { font-size: 13px; }

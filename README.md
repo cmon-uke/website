@@ -13,7 +13,7 @@ Most changes are made in the **website editor** at <https://app.pagescms.org>. Y
 1. Open **Team profiles** and click your name.
 2. Change the fields you want: role, short bio, interests, education, biography.
 3. **Links:** add one line per link. Copy the icon names from an existing profile: `envelope` (e-mail), `graduation-cap` (Google Scholar), and `globe` (website) use icon pack `fas`; `orcid` uses `fab`.
-4. **Photo:** open **Media → Team photos**, go into your folder, and upload a square photo named `avatar.jpg`. It replaces the old one.
+4. **Photo:** open **Media → Team photos**, go into your folder, and upload a square photo named `avatar.jpg`, at least 600 × 600 px with your face in the center. It replaces the old one.
 
 ### Add a publication
 
@@ -108,5 +108,6 @@ Open the failed run on the **Actions** tab. The error usually names the file. Th
 ### Other notes
 
 - Building locally changes `assets/jsconfig.json`; don't commit that change.
+- The People page uses a copy of the theme's people block ([layouts/partials/blocks/people.html](layouts/partials/blocks/people.html), from blox-bootstrap v5.9.7). The only change: each card gets a class per group (`people-group-lab-members`, `people-group-alumni`, …), which [assets/scss/custom.scss](assets/scss/custom.scss) uses for card widths and photo sizes. After a theme update, compare the copy with the theme's version.
 - The theme still includes the Decap CMS and Netlify plugins from the template (`config/_default/module.yaml`). Neither is used on GitHub Pages.
 - Until December 2026 the publication list lived in the Google Doc "Lab Publication List" in the lab Drive; the site no longer reads it.
