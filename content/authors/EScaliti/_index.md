@@ -14,12 +14,12 @@ authors:
 superuser: false
 
 # Role/position/tagline
-role: 
+role: Postdoc, IIT
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: University of Turin
-  url: https://www.management.unito.it/do/docenti.pl/Alias?eugenio.scaliti#tab-profilo
+- name: Italian Institute of Technology
+  url: https://www.iit.it
 
 # Short bio (displayed in user profile at end of posts)
 bio: 

@@ -228,3 +228,13 @@
 .people-widget .people-group-alumni .portrait-title h2 {
   font-size: 0.9rem;
 }
+
+/* Role line under each name: the theme's 12.6 px light grey is hard to read. */
+.people-widget .portrait-title h3 {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.7);
+}
+.dark .people-widget .portrait-title h3 {
+  color: rgba(255, 255, 255, 0.75);
+}
