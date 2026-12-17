@@ -195,8 +195,8 @@
 /* People page. Cards: up to 7 per row on desktop, 2 side by side on phones.
    Two tiers, with text scaled to the photo (name ≈ 0.13 × photo width,
    never below 13 px; fixed px, since the theme shrinks rem on phones):
-     PI and lab members      photo 130, name 18, role 14
-     Affiliated and Alumni   photo  95, name 16, role 13
+     PI and lab members      photo 145, name 18, role 14
+     Affiliated and Alumni   photo 110, name 16, role 13
    The group classes come from layouts/partials/blocks/people.html. */
 .people-widget .people-person {
   flex: 0 0 auto;   /* override Bootstrap's col-12 (full width on phones) */
@@ -222,8 +222,13 @@
   padding-bottom: 30px;
 }
 
+.people-widget .people-person {
+  padding-left: 6px;  /* theme: 15 px; wider photos in a row of 7 */
+  padding-right: 6px;
+}
 .people-widget .avatar {
-  max-width: 130px;
+  width: 100%;        /* theme: 80 % of the card */
+  max-width: 145px;
   border: 1px solid rgba(0, 0, 0, 0.12); /* ring for photos with a white background */
 }
 .people-widget .portrait-title h2 { font-size: 18px; }
@@ -238,7 +243,7 @@
 .people-widget .network-icon { font-size: 14px; }
 
 .people-widget .people-group-affiliated .avatar,
-.people-widget .people-group-alumni .avatar { max-width: 95px; }
+.people-widget .people-group-alumni .avatar { max-width: 110px; }
 .people-widget .people-group-affiliated .portrait-title h2,
 .people-widget .people-group-alumni .portrait-title h2 { font-size: 16px; }
 .people-widget .people-group-affiliated .portrait-title h3,
