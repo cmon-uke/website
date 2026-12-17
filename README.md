@@ -108,5 +108,6 @@ Open the failed run on the **Actions** tab. The error usually names the file. Th
 ### Other notes
 
 - Building locally changes `assets/jsconfig.json`; don't commit that change.
+- The People page uses a copy of the theme's people block ([layouts/partials/blocks/people.html](layouts/partials/blocks/people.html), from blox-bootstrap v5.9.7). The only change: each card gets a class per group (`people-group-lab-members`, `people-group-alumni`, …), which [assets/scss/custom.scss](assets/scss/custom.scss) uses for card widths and photo sizes. After a theme update, compare the copy with the theme's version.
 - The theme still includes the Decap CMS and Netlify plugins from the template (`config/_default/module.yaml`). Neither is used on GitHub Pages.
 - Until December 2026 the publication list lived in the Google Doc "Lab Publication List" in the lab Drive; the site no longer reads it.

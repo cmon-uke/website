@@ -191,3 +191,40 @@
 }
 #selected_publications .year::before { content: " ("; }
 #selected_publications .year::after { content: ")"; }
+
+/* People page: smaller cards, so a group of up to 7 fits one row on desktop
+   and two cards sit side by side on phones. Affiliated and Alumni get smaller
+   photos than current members. The group classes come from
+   layouts/partials/blocks/people.html. */
+.people-widget .people-person {
+  flex: 0 0 auto;   /* override Bootstrap's col-12 (full width on phones) */
+  max-width: none;
+  width: 50%;
+}
+@media (min-width: 576px) {
+  .people-widget .people-person { width: 33.33%; }
+}
+@media (min-width: 768px) {
+  .people-widget .people-person { width: 25%; }
+}
+@media (min-width: 992px) {
+  .people-widget .people-person { width: 14.28%; }
+}
+
+.people-widget .people-group-principal-investigator {
+  width: auto;      /* room for the role on one line */
+}
+
+.people-widget .avatar {
+  max-width: 130px;
+  border: 1px solid rgba(0, 0, 0, 0.12); /* ring for photos with a white background */
+}
+
+.people-widget .people-group-affiliated .avatar,
+.people-widget .people-group-alumni .avatar {
+  max-width: 95px;
+}
+.people-widget .people-group-affiliated .portrait-title h2,
+.people-widget .people-group-alumni .portrait-title h2 {
+  font-size: 0.9rem;
+}
